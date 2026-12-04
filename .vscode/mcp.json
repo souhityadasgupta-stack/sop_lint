@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "sop-lint": {
+      "type": "stdio",
+      "command": "C:\\Users\\souhitya dasgupta\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "args": [
+        "C:\\Users\\souhitya dasgupta\\OneDrive\\Desktop\\sop_lint\\mcp_server.py"
+      ]
+    }
+  }
+}
